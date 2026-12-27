@@ -32,6 +32,14 @@ Nginx, systemd, PostgreSQL, Redis and Celery, and has automated off-site backups
 
 ---
 
+### 🐧 Linux & Ubuntu Desktop
+
+| Project | What it is | Stack |
+|---|---|---|
+| [Repaint](https://github.com/MohammedAMohsen/repaint-themes) | Recolors the whole Ubuntu desktop on top of Yaru (shell, GTK3/GTK4 apps, terminal): 45 themes, themes from your wallpaper, one-click undo | Python · GTK4 · libadwaita |
+
+---
+
 ### 📚 Course Notes
 
 My study notes from courses, written in Arabic. They are learning material, not projects.
