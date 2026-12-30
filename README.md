@@ -11,9 +11,10 @@ frontend with AI assistance and connect it to my own APIs, so the result is a co
 ### ⭐ Featured: StoryHub
 
 **[storyhubapp.com](https://storyhubapp.com)** is a bilingual (English/Arabic) writing platform,
-built with Django REST Framework and React/TypeScript. It runs in production on a VPS with
-Nginx, systemd, PostgreSQL, Redis and Celery, and has automated off-site backups.
-→ [Product overview and design decisions](https://github.com/MohammedAMohsen/storyhub)
+built with Django REST Framework and React/TypeScript. I first ran it on a VPS I set up myself
+(Nginx, systemd, PostgreSQL, Redis, Celery, off-site backups), then moved it to free managed
+services (Render, Neon, Backblaze B2, Resend) without changing its address.
+→ [Source code](https://github.com/MohammedAMohsen/storyhub) · [How it was deployed](https://github.com/MohammedAMohsen/storyhub#deployment)
 
 ---
 
@@ -21,7 +22,7 @@ Nginx, systemd, PostgreSQL, Redis and Celery, and has automated off-site backups
 
 | Project | What it is | Stack |
 |---|---|---|
-| [storyhub](https://github.com/MohammedAMohsen/storyhub) | Live writing platform with a social layer (overview, code is private) | DRF · React · PostgreSQL |
+| [storyhub](https://github.com/MohammedAMohsen/storyhub) | Live writing platform with a social layer, full source and deployment story | DRF · React · PostgreSQL |
 | [django-drf-starter](https://github.com/MohammedAMohsen/django-drf-starter) | Ready-to-use Django + DRF starter: accounts, JWT, Google sign-in, Celery, deployment files | Django · DRF · Celery |
 | [GreatCart](https://github.com/MohammedAMohsen/GreatCart) | E-commerce store: cart, variations, orders, reviews (simulated payment) | Django |
 | [djoser-advanced](https://github.com/MohammedAMohsen/djoser-advanced) | Customised Djoser authentication: email-change flow, validators, consistent responses | DRF · Djoser · JWT |
