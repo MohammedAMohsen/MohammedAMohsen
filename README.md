@@ -22,6 +22,7 @@ services (Render, Neon, Backblaze B2, Resend) without changing its address.
 
 | Project | What it is | Stack |
 |---|---|---|
+| [Loupeline](https://github.com/MohammedAMohsen/loupeline-overview)<br>🚧 **In development** | Multi-tenant SaaS for client review and approval in creative agencies. Backend complete, UX/UI & frontend next (product and engineering docs, code is private) | Django · DRF · PostgreSQL RLS · Channels · Celery |
 | [storyhub](https://github.com/MohammedAMohsen/storyhub) | Live writing platform with a social layer, full source and deployment story | DRF · React · PostgreSQL |
 | [django-drf-starter](https://github.com/MohammedAMohsen/django-drf-starter) | Ready-to-use Django + DRF starter: accounts, JWT, Google sign-in, Celery, deployment files | Django · DRF · Celery |
 | [GreatCart](https://github.com/MohammedAMohsen/GreatCart) | E-commerce store: cart, variations, orders, reviews (simulated payment) | Django |
